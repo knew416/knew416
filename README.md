@@ -1,22 +1,47 @@
 <h1 align="center">Keneisha Newman</h1>
 
-<h3 align="center">Identity & Access Management | AI Identity Security | AI Governance</h3>
+<h3 align="center">
+Identity & Access Management | AI Identity Security | AI Governance
+</h3>
 
 <p align="center">
-Microsoft Entra ID | Okta | PowerShell | Access Governance | Automation
+Identity Governance & Administration (IGA) | Non-Human Identities (NHI) | Identity Lifecycle Management | Security Automation
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge" alt="Microsoft Entra ID" />
-  <img src="https://img.shields.io/badge/Okta-007DC1?style=for-the-badge" alt="Okta" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/Access_Governance-674EA7?style=for-the-badge" alt="Access Governance" />
-  <img src="https://img.shields.io/badge/AI_Identity_Security-183153?style=for-the-badge" alt="AI Identity Security" />
-</p>
+
+
+<h3 align="center">🔐 Identity & Access Management</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CompTIA-Security%2B-red?style=for-the-badge" alt="CompTIA Security+" />
-  <img src="https://img.shields.io/badge/Okta-Certified_Administrator-007DC1?style=for-the-badge" alt="Okta Certified Administrator" />
+  <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge" alt="Microsoft Entra ID"/>
+  <img src="https://img.shields.io/badge/Okta-007DC1?style=for-the-badge" alt="Okta"/>
+  <img src="https://img.shields.io/badge/Access_Governance-674EA7?style=for-the-badge" alt="Access Governance"/>
+</p>
+
+<h3 align="center">🤖 AI Identity Security & Governance</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft_Entra_Agent_ID-0078D4?style=for-the-badge" alt="Microsoft Entra Agent ID"/>
+  <img src="https://img.shields.io/badge/AI_Identity_Security-183153?style=for-the-badge" alt="AI Identity Security"/>
+  <img src="https://img.shields.io/badge/Non--Human_Identities-FF8C00?style=for-the-badge" alt="Non-Human Identities"/>
+  <img src="https://img.shields.io/badge/AI_Governance-2E8B57?style=for-the-badge" alt="AI Governance"/>
+</p>
+
+<h3 align="center">⚙️ Automation & Technical Tools</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge" alt="PowerShell"/>
+  <img src="https://img.shields.io/badge/Microsoft_Graph-0078D4?style=for-the-badge" alt="Microsoft Graph"/>
+</p>
+
+<h3 align="center">🏆 Professional Certifications</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CompTIA-Security%2B-red?style=for-the-badge" alt="CompTIA Security+"/>
+  <img src="https://img.shields.io/badge/Okta-Certified_Administrator-007DC1?style=for-the-badge" alt="Okta Certified Administrator"/>
+</p>
+
+
 </p>
 
 📫 **Let's Connect:**
@@ -41,6 +66,7 @@ I’m also exploring AI identity security: how to identify non-human identities,
 
 | Project | Focus |
 | --- | --- |
+| [AI Agent Identity Governance](https://github.com/knew416/VSR-Entra-AI-Agent-Identity-Governance) | Provisioning and governing AI agent identities in Microsoft Entra, automating discovery with PowerShell and Microsoft Graph, validating ownership and sponsorship, detecting governance risks, and managing agent lifecycles. |
 | [JML Automation](https://github.com/knew416/Entra-ID-JML-PowerShell-Automation) | Automating joiner, mover, and leaver workflows with PowerShell and Microsoft Graph. |
 | [Entra ID Access Reviews](https://github.com/knew416/Entra-ID-Access-Reviews-Lab) | Reviewing access, recording decisions, and supporting least privilege. |
 | [AI Identity Management Lab](https://github.com/knew416/AI-Identity-Keycloak-Lab) | AI agent access using OAuth 2.0, OpenID Connect, JWT validation, and least-privilege permissions. |
